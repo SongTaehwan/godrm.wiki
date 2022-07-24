@@ -1,1 +1,4 @@
-Welcome to the project wiki!
+### Introduction
+Godrm 프로젝트을 진행하며 지나온 의사결정 과정에 대한 기록을 확인할 수 있습니다.
+
+### Index
